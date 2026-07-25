@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "rppg-skin-tone-equity: Fitzpatrick-stratified error in cross-dataset deep rPPG heart-rate estimation"
+type: dataset
+authors:
+  - family-names: Switzer
+    given-names: Belinda
+date-released: 2026-07-22
+license: MIT
+repository-code: "https://github.com/QEbellavita/rppg-skin-tone-equity"
+keywords:
+  - rppg
+  - remote-photoplethysmography
+  - fairness
+  - skin-tone
+  - fitzpatrick
+  - heart-rate
+  - equity
+abstract: >-
+  A reproducible method and bounded aggregate report for evaluating skin-tone
+  equity in camera-derived heart-rate estimation. Public releases exclude
+  subject-linked output, external data, model weights, and unpublished
+  experiment plans.

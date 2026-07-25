@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Never commit data, weights, or per-subject output
+*.zip
+*.mat
+*.npy
+*.pth
+*.pt
+*.log
